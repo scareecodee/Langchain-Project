@@ -16,7 +16,11 @@ Context:
 
 Question: {question}
 
-Answer:"""
+Answer:
+Answer in plain text only. Do not use Markdown, tables, bold, or bullet symbols.
+Use short paragraphs
+"""
+
 )
 
 def get_llm():
